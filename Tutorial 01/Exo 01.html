@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Attendance Table</title>
+  <style>
+    table {
+      border-collapse: collapse; 
+      width: 90%;
+      margin: 25px auto;
+    }
+    th, td {
+      border: 2px solid rgb(157, 2, 204);
+      padding: 8px;
+    }
+
+  </style>
+</head>
+<body>
+  <h2 style="text-align:enter;">Student Attendance</h2>
+
+  <table>
+    <thead>
+      <tr>
+        <th rowspan="2">Student ID</th>
+        <th rowspan="2">Last Name</th>
+        <th rowspan="2">First Name</th>
+        <th rowspan="2">Course</th>
+        <th colspan="2">Session Date</th>
+      </tr>
+      <tr>
+        <th>Present</th>
+        <th>Participated</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+          <td>202031060878</td>
+        <td>BRAHIMI</td>
+        <td>HAITHEM</td>
+        <td>PAW</td>
+        <th><input type="checkbox"></th>
+        <th><input type="checkbox"></th>
+      </tr><tr>
+          <td>200331060357</td>
+        <td>CHIAD</td>
+        <td>ADEL</td>
+        <td>PAW</td>
+        <th><input type="checkbox"></th>
+        <th><input type="checkbox"></th>
+      </tr>
+
+    </tbody>
+  </table>
+</body>
+</html>
